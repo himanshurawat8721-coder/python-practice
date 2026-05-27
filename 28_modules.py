@@ -1,0 +1,3 @@
+# in modules we use somebody else's code in our code, we can use modules in python by importing them, there are many built-in modules in python like math, random, datetime etc. we can also create our own modules by creating a python file and defining some functions or variables in it and then importing that file in another python file.
+import math #this is how we import a module in python.
+print(math.sqrt(16)) #this is how we use a function from a module, we use the module name followed by a dot and then the function name and its arguments.
